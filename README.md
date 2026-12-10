@@ -3,13 +3,21 @@
 MCP server for Musfiraai — request free custom tools, automations, AI agents, and n8n workflows directly from Claude Desktop, Claude Code, or any MCP-compatible client.
 
 <!-- AUTO-SEO:START -->
-> **Summary:** musfiraai-mcp provides an MCP server that lets users submit free build requests and check their status. It integrates with Claude Desktop, Claude Code, and any MCP-compatible client, supporting n8n workflows.
+> **Summary:** An MCP server for Musfiraai with tools to submit free build requests and check requests by email. Connect it using npx from Claude Desktop, Claude Code, or another MCP-compatible client.
 
-**Keywords:** mcp · claude · n8n · workflows · automations · custom-tools
+**Keywords:** automations · claude · custom-tools · mcp · n8n · workflows · claude-code · mcp-server · claude-desktop · javascript
+
+### FAQ
+
+**What tools does the server provide?**  
+request_free_build submits a free build request with a name, email, type, and description. check_request_status looks up all requests made with a given email.
+
+**How do I connect the server?**  
+Configure an MCP server named musfiraai with command npx and args ["-y", "musfiraai-mcp"].
 
 ### Related projects
 - [musfiraai-mcp-server](https://github.com/musman550/musfiraai-mcp-server): Musfiraai MCP server — company info, services, FAQ, reviews, brands as MCP tools/resources/prompts
-- [musfiraai-cli](https://github.com/musman550/musfiraai-cli)
+- [musfiraai-cli](https://github.com/musman550/musfiraai-cli): musfiraai-cli: terminal tool to request free custom AI tools, automations, and n8n workflows from Musfiraai
 - [musfiraai-tool-assets](https://github.com/musman550/musfiraai-tool-assets): Screenshots served via commit-pinned CDN URLs for musfiraai tools
 - [Website](https://musfiraai.com)
 
